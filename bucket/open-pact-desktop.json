@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.2",
   "description": "Desktop apps for open-pact: join a company and check this device, and edit deployment manifests",
   "homepage": "https://github.com/gaboe/open-pact",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/gaboe/open-pact/releases/download/v0.9.0/open-pact-desktop-0.9.0-windows-x64.zip",
-      "hash": "181389d51c4a8d2a75c32d545d01c4fb6cd27a823e5d9abeb890def8f2b81f2d"
+      "url": "https://github.com/gaboe/open-pact/releases/download/v0.10.2/open-pact-desktop-0.10.2-windows-x64.zip",
+      "hash": "11da2ba51e2102749957abe3c3eb5b35c70e57ebe0714cc88b9b4bef6d38c45f"
     }
   },
   "shortcuts": [
