@@ -1,12 +1,18 @@
 {
-  "version": "0.10.2",
+  "version": "0.11.0",
   "description": "Open Pact client.",
   "homepage": "https://github.com/gaboe/open-pact",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/gaboe/open-pact/releases/download/v0.10.2/open-pact-client-x86_64-pc-windows-msvc.exe",
-      "hash": "5a0d4606e7138ffce2458edceefc5ce991e3469c5d2a26b0667fcc0a36ad21ae"
+      "url": [
+        "https://github.com/gaboe/open-pact/releases/download/v0.11.0/open-pact-client-x86_64-pc-windows-msvc.exe",
+        "https://github.com/gaboe/open-pact/releases/download/v0.11.0/open-pact-client-job-x86_64-pc-windows-msvc.exe#/open-pact-client-job.exe"
+      ],
+      "hash": [
+        "ed8071a3898eef8332b55c295763c1dc353ce65cacdb791d8ec5700613c332ef",
+        "c468bb85830739434726db68d873fbacd3c17dc2b09ef72da42f833549658480"
+      ]
     }
   },
   "bin": [["open-pact-client-x86_64-pc-windows-msvc.exe", "open-pact-client"]],
@@ -16,12 +22,21 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/gaboe/open-pact/releases/download/v$version/open-pact-client-x86_64-pc-windows-msvc.exe"
+        "url": [
+          "https://github.com/gaboe/open-pact/releases/download/v$version/open-pact-client-x86_64-pc-windows-msvc.exe",
+          "https://github.com/gaboe/open-pact/releases/download/v$version/open-pact-client-job-x86_64-pc-windows-msvc.exe#/open-pact-client-job.exe"
+        ]
       }
     },
-    "hash": {
-      "url": "https://github.com/gaboe/open-pact/releases/download/v$version/SHA256SUMS",
-      "regex": "(?m)^(?<sha256>[0-9a-f]{64})  open-pact-client-x86_64-pc-windows-msvc[.]exe$"
-    }
+    "hash": [
+      {
+        "url": "https://github.com/gaboe/open-pact/releases/download/v$version/SHA256SUMS",
+        "regex": "(?m)^(?<sha256>[0-9a-f]{64})  open-pact-client-x86_64-pc-windows-msvc[.]exe$"
+      },
+      {
+        "url": "https://github.com/gaboe/open-pact/releases/download/v$version/SHA256SUMS",
+        "regex": "(?m)^(?<sha256>[0-9a-f]{64})  open-pact-client-job-x86_64-pc-windows-msvc[.]exe$"
+      }
+    ]
   }
 }
