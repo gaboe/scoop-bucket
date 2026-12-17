@@ -1,17 +1,17 @@
 {
-  "version": "0.15.2",
+  "version": "0.16.0",
   "description": "Open Pact client.",
   "homepage": "https://github.com/gaboe/open-pact",
   "license": "MIT",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/gaboe/open-pact/releases/download/v0.15.2/open-pact-client-x86_64-pc-windows-msvc.exe",
-        "https://github.com/gaboe/open-pact/releases/download/v0.15.2/open-pact-client-job-x86_64-pc-windows-msvc.exe#/open-pact-client-job.exe"
+        "https://github.com/gaboe/open-pact/releases/download/v0.16.0/open-pact-client-x86_64-pc-windows-msvc.exe",
+        "https://github.com/gaboe/open-pact/releases/download/v0.16.0/open-pact-client-job-x86_64-pc-windows-msvc.exe#/open-pact-client-job.exe"
       ],
       "hash": [
-        "5141c17823786fb2eee49a5752e4e8541b15c7ebac2928ef643248faac555d5f",
-        "b6493a0ab49fa28c2710be53e0018af2dc03a9354f69fb5377c29b7fe4c92bd9"
+        "ca67cdbb254fa8451a6d34a4fe5e337c820d2e2a0c563d475748f72d07e5fb5b",
+        "c525ef3f90d051b02f45c112368eb6839774a597004c17152b9d9bc03081a474"
       ]
     }
   },
